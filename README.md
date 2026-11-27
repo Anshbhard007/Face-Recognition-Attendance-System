@@ -147,3 +147,5 @@ Settings -> Authorisation. When a PIN is set it is required to delete people, ad
 | Email "Authentication failed" | Use an app password; check port/security pair (587 + STARTTLS, 465 + SSL) |
 | WhatsApp error 63015/63016 | Recipient has not joined the sandbox, or a template is required |
 | Faces rarely recognised | Better light, face the camera, enrol 5+ samples with small pose changes, lower the threshold slightly |
+#   F a c e - R e c o g n i t i o n - A t t e n d a n c e - S y s t e m  
+ 
