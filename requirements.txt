@@ -1,0 +1,13 @@
+# Face Recognition Attendance Management System
+opencv-python>=4.8.0      # YuNet 2023mar needs OpenCV 4.8+
+numpy
+pandas
+Pillow
+matplotlib
+openpyxl
+reportlab
+twilio
+
+# Optional: store the SMTP password / Twilio token in the OS keyring instead of
+# typing them every session (environment variables work without it).
+# keyring
